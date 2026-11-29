@@ -16,6 +16,7 @@
         "category": {"enum": ["energy", "macronutrient", "fatty_acid", "vitamin", "mineral", "other"]},
         "unit": {"enum": ["g", "mg", "ug", "L", "kcal"]},
         "fdc_nutrient_ids": {"type": "array", "items": {"type": "integer"}},
+        "fdc_unit": {"enum": ["G", "MG", "UG", "KCAL", null]},
         "legacy_swift_symbol": {"type": ["string", "null"]},
         "legacy_nqi_role": {"enum": ["required", "limited", "required_and_restricted", null]},
         "notes": {"type": "string"}

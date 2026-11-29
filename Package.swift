@@ -22,7 +22,11 @@ let package = Package(
             name: "Scoop",
             dependencies: [
                         .product(name: "OrderedCollections", package: "swift-collections")
-                    ]),
+                    ],
+            resources: [
+                // Generated from /reference-data by `python -m scoop_ref bundle`.
+                .copy("Resources/scoop-reference.json")
+            ]),
         .testTarget(
             name: "ScoopTests",
             dependencies: ["Scoop"]),

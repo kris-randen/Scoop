@@ -4,12 +4,12 @@ from pathlib import Path
 import pytest
 
 from scoop_ref import load, validate
-from scoop_ref.bundle import bundle_text
+from scoop_ref.bundle import bundle_path, bundle_text
 from scoop_ref.legacy_swift import (compare_required_intakes, parse_daily_value_profile,
                                     parse_required_intakes, symbol_map)
 
 REF = load()
-SWIFT = REF.data_dir.parent / "Sources" / "Scoop" / "Models" / "Nutrients"
+SWIFT = REF.data_dir / "legacy" / "swift_source_c450488"  # frozen copies of the pre-migration Swift files
 
 
 def test_data_is_valid():
@@ -64,7 +64,7 @@ def test_every_group_has_a_full_micronutrient_profile():
 
 
 def test_bundle_is_in_sync():
-    built = REF.data_dir / "build" / "scoop-reference.json"
+    built = bundle_path(REF)
     assert built.read_text(encoding="utf-8") == bundle_text(REF), "run: python -m scoop_ref bundle"
 
 
@@ -100,3 +100,28 @@ def test_legacy_daily_values_reproduce_swift_exactly():
         nid = sym[lv.swift_symbol]
         expected = lv.value / 1000 if nid == "water" else lv.value  # legacy stored water in grams
         assert dv[nid].value == pytest.approx(expected), nid
+
+
+def test_nasem_table_parser_on_sample_html():
+    from scoop_ref.sources import parse_nasem_table
+    page = """<html><body><table>
+    <thead><tr><th>Life Stage Group</th><th>Calcium (mg/d)</th><th>Choline<sup>g</sup> (g/d)</th><th>Boron (mg/d)</th></tr></thead>
+    <tbody>
+    <tr><td>Infants</td><td></td><td></td><td></td></tr>
+    <tr><td>0–6 mo</td><td>200*</td><td>ND<sup>e</sup></td><td>ND</td></tr>
+    <tr><td>Males</td><td></td><td></td><td></td></tr>
+    <tr><td>19–30 y</td><td>1,000</td><td>3.5</td><td>20</td></tr>
+    <tr><td>&gt; 70 y</td><td>1,200</td><td>3.5</td><td>20</td></tr>
+    <tr><td>Pregnancy</td><td></td><td></td><td></td></tr>
+    <tr><td>≤18 y</td><td>1 300</td><td>3.0</td><td>17</td></tr>
+    </tbody></table></body></html>"""
+    rows = {(v.nutrient_id, v.life_stage_id): v for v in parse_nasem_table("appJ_tab9", page, {"calcium": "mg", "choline": "mg"})}
+    assert ("boron", "male_19_30y") not in rows
+    assert rows[("calcium", "infant_0_6m")].value == 200
+    assert rows[("choline", "infant_0_6m")].value is None
+    assert rows[("calcium", "male_19_30y")].value == 1000
+    assert rows[("choline", "male_19_30y")].value == 3500  # g -> mg
+    assert rows[("calcium", "male_gt70y")].value == 1200
+    assert rows[("calcium", "pregnancy_14_18y")].value == 1300
+    t = {(v.nutrient_id, v.life_stage_id): v for v in parse_nasem_table("appJ_tab3", page, {"calcium": "mg", "choline": "mg"})}
+    assert t[("calcium", "infant_0_6m")].kind == "AI" and t[("calcium", "male_19_30y")].kind == "RDA"

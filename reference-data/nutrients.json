@@ -9,6 +9,7 @@
       "fdc_nutrient_ids": [
         1008
       ],
+      "fdc_unit": "KCAL",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.energy",
         "nqi_role": "required"
@@ -23,6 +24,7 @@
       "fdc_nutrient_ids": [
         1003
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.protein",
         "nqi_role": "required"
@@ -37,6 +39,7 @@
       "fdc_nutrient_ids": [
         1005
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.carbs",
         "nqi_role": "limited"
@@ -51,6 +54,7 @@
       "fdc_nutrient_ids": [
         1079
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.fiber",
         "nqi_role": "required"
@@ -65,6 +69,7 @@
       "fdc_nutrient_ids": [
         2000
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.sugar",
         "nqi_role": "limited"
@@ -79,6 +84,7 @@
       "fdc_nutrient_ids": [
         1004
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.fats",
         "nqi_role": "required_and_restricted"
@@ -93,6 +99,7 @@
       "fdc_nutrient_ids": [
         1051
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.water",
         "nqi_role": "required"
@@ -107,6 +114,7 @@
       "fdc_nutrient_ids": [
         1278
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.epa",
         "nqi_role": "required"
@@ -121,6 +129,7 @@
       "fdc_nutrient_ids": [
         1272
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.dha",
         "nqi_role": "required"
@@ -135,6 +144,7 @@
       "fdc_nutrient_ids": [
         1269
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.linoleicAcid",
         "nqi_role": "limited"
@@ -149,6 +159,7 @@
       "fdc_nutrient_ids": [
         1270
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.aLinoleicAcid",
         "nqi_role": "limited"
@@ -163,6 +174,7 @@
       "fdc_nutrient_ids": [
         1258
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.saturatedFat",
         "nqi_role": "limited"
@@ -177,6 +189,7 @@
       "fdc_nutrient_ids": [
         1257
       ],
+      "fdc_unit": "G",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.transFat",
         "nqi_role": "limited"
@@ -191,6 +204,7 @@
       "fdc_nutrient_ids": [
         1253
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Macro.cholesterol",
         "nqi_role": "limited"
@@ -205,6 +219,7 @@
       "fdc_nutrient_ids": [
         1106
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.a",
         "nqi_role": "required"
@@ -219,6 +234,7 @@
       "fdc_nutrient_ids": [
         1162
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.c",
         "nqi_role": "required"
@@ -233,6 +249,7 @@
       "fdc_nutrient_ids": [
         1114
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.d",
         "nqi_role": "required"
@@ -247,6 +264,7 @@
       "fdc_nutrient_ids": [
         1109
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.e",
         "nqi_role": "required"
@@ -261,6 +279,7 @@
       "fdc_nutrient_ids": [
         1185
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.k",
         "nqi_role": "required"
@@ -275,6 +294,7 @@
       "fdc_nutrient_ids": [
         1165
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b1",
         "nqi_role": "required"
@@ -289,6 +309,7 @@
       "fdc_nutrient_ids": [
         1166
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b2",
         "nqi_role": "required"
@@ -303,6 +324,7 @@
       "fdc_nutrient_ids": [
         1167
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b3",
         "nqi_role": "required"
@@ -317,6 +339,7 @@
       "fdc_nutrient_ids": [
         1170
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b5",
         "nqi_role": "required"
@@ -331,6 +354,7 @@
       "fdc_nutrient_ids": [
         1175
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b6",
         "nqi_role": "required"
@@ -345,6 +369,7 @@
       "fdc_nutrient_ids": [
         1176
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b7",
         "nqi_role": "required"
@@ -359,6 +384,7 @@
       "fdc_nutrient_ids": [
         1177
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b9",
         "nqi_role": "required"
@@ -373,6 +399,7 @@
       "fdc_nutrient_ids": [
         1178
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b12",
         "nqi_role": "required"
@@ -387,6 +414,7 @@
       "fdc_nutrient_ids": [
         1180
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Vitamin.b4",
         "nqi_role": "required"
@@ -401,6 +429,7 @@
       "fdc_nutrient_ids": [
         1087
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Ca",
         "nqi_role": "required"
@@ -415,6 +444,7 @@
       "fdc_nutrient_ids": [
         1088
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Cl",
         "nqi_role": "required"
@@ -429,6 +459,7 @@
       "fdc_nutrient_ids": [
         1096
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Cr",
         "nqi_role": "required"
@@ -443,6 +474,7 @@
       "fdc_nutrient_ids": [
         1098
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Cu",
         "nqi_role": "required"
@@ -457,6 +489,7 @@
       "fdc_nutrient_ids": [
         1099
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.F",
         "nqi_role": "required"
@@ -471,6 +504,7 @@
       "fdc_nutrient_ids": [
         1100
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.I",
         "nqi_role": "required"
@@ -485,6 +519,7 @@
       "fdc_nutrient_ids": [
         1089
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Fe",
         "nqi_role": "required"
@@ -499,6 +534,7 @@
       "fdc_nutrient_ids": [
         1090
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Mg",
         "nqi_role": "required"
@@ -513,6 +549,7 @@
       "fdc_nutrient_ids": [
         1101
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Mn",
         "nqi_role": "required"
@@ -527,6 +564,7 @@
       "fdc_nutrient_ids": [
         1102
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Mo",
         "nqi_role": "required"
@@ -541,6 +579,7 @@
       "fdc_nutrient_ids": [
         1091
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.P",
         "nqi_role": "required"
@@ -555,6 +594,7 @@
       "fdc_nutrient_ids": [
         1092
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.K",
         "nqi_role": "required"
@@ -569,6 +609,7 @@
       "fdc_nutrient_ids": [
         1103
       ],
+      "fdc_unit": "UG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Se",
         "nqi_role": "required"
@@ -583,6 +624,7 @@
       "fdc_nutrient_ids": [
         1093
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Na",
         "nqi_role": "limited"
@@ -597,6 +639,7 @@
       "fdc_nutrient_ids": [
         1095
       ],
+      "fdc_unit": "MG",
       "legacy": {
         "swift_symbol": "Nutrient.Micro.Mineral.Zn",
         "nqi_role": "required"

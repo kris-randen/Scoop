@@ -39,6 +39,7 @@ class Nutrient:
     category: str
     unit: str
     fdc_nutrient_ids: tuple[int, ...]
+    fdc_unit: Optional[str]  # unit name FDC reports for this nutrient (G, MG, UG, KCAL), per 100 g food
     legacy_swift_symbol: Optional[str]
     legacy_nqi_role: Optional[str]
     notes: str = ""
@@ -154,6 +155,7 @@ class ReferenceData:
             n["id"]: Nutrient(
                 id=n["id"], name=n["name"], category=n["category"], unit=n["unit"],
                 fdc_nutrient_ids=tuple(n.get("fdc_nutrient_ids", [])),
+                fdc_unit=n.get("fdc_unit"),
                 legacy_swift_symbol=(n.get("legacy") or {}).get("swift_symbol"),
                 legacy_nqi_role=(n.get("legacy") or {}).get("nqi_role"),
                 notes=n.get("notes", ""),

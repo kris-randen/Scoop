@@ -24,7 +24,10 @@ public struct FDCFood: Decodable {
     }
     
     public var energy: Energy {
-        let foodNutrient = foodNutrients.first { $0.nutrientName.lowercased() == "energy" }!
+        // FDC lists energy under several ids (1008 kcal, 1062 kJ, 2047/2048 Atwater); the first "Energy"
+        // row is often the kJ one, so pick kcal explicitly.
+        let foodNutrient = foodNutrients.first { $0.nutrientId == Constants.Nutrients.FDCid.energy }
+            ?? foodNutrients.first { $0.nutrientName.lowercased().hasPrefix("energy") && $0.unitName.lowercased() == "kcal" }!
         return Energy(value: foodNutrient.value, unit: .kcal)
     }
 }

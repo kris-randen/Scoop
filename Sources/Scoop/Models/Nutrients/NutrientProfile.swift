@@ -343,21 +343,9 @@ public struct Profiles {
                 "arugula": arugula,
                 "carrot": carrot
     ]
-    public static let profile = NutrientProfile(
-        intakes: NutrientIntakes(intakes: [
-            .vitamin: VitaminIntakes(intakes: [
-                .a: 900, .c: 90, .d: 20, .e: 15, .k: 120, .b1: 1.2, .b2: 1.3,
-                .b3: 16, .b6: 1.7, .b9: 400, .b12: 2.4, .b5: 5, .b7: 30, .b4: 550
-            ]),
-            .mineral: MineralIntakes(intakes: [
-                .Ca: 1300, .Cr: 35, .Cu: 900, .F: 4, .I: 150, .Fe: 18, .Mg: 420, .Mn: 2.3,
-                .Mo: 45, .P: 1250, .Se: 55, .Zn: 11, .K: 4700, .Na: 2300, .Cl: 2.3
-            ]),
-            .macro: MacroIntakes(intakes: [
-                .water: 3700, .carbs: 130, .sugar: 20, .fats: 78, .fiber: 38, .linoleicAcid: 17, .aLinoleicAcid: 1.6, .protein: 56, .energy: Constants.DRI.energy, .cholesterol: 300.0, .saturatedFat: 13.0, .transFat: 2.0, .epa: 0.5, .dha: 0.5
-            ])
-        ]), description: "Daily Value",
-        type: .value)
+    /// Legacy NQI daily values, loaded from the shared reference data (profile "scoop_legacy_v0").
+    /// Values are identical to the previous hand-typed literal; see reference-data/daily_values.
+    public static let profile = ReferenceData.shared.dailyValueProfile("scoop_legacy_v0")
     
     public static let boostHighProteinDrink = NutrientProfile(
         intakes: NutrientIntakes(intakes: [

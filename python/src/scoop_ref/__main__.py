@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from . import load, validate
-from .bundle import bundle_text
+from .bundle import bundle_path, bundle_text
 from .legacy_swift import compare_required_intakes, parse_required_intakes, symbol_map
 
 
@@ -34,14 +34,14 @@ def main(argv=None) -> int:
         return 1 if errs else 0
 
     if a.cmd == "bundle":
-        out = Path(a.out) if a.out else ref.data_dir / "build" / "scoop-reference.json"
+        out = Path(a.out) if a.out else bundle_path(ref)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(bundle_text(ref), encoding="utf-8")
         print(f"wrote {out}")
         return 0
 
     if a.cmd == "legacy":
-        root = Path(a.swift_root) if a.swift_root else ref.data_dir.parent / "Sources" / "Scoop" / "Models" / "Nutrients"
+        root = Path(a.swift_root) if a.swift_root else ref.data_dir / "legacy" / "swift_source_c450488"
         legacy = parse_required_intakes(root / "RequiredIntakes.swift")
         sym = symbol_map(ref)
         out_csv = ref.data_dir / "legacy" / "swift_required_intakes_v0.csv"

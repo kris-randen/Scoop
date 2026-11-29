@@ -1,0 +1,67 @@
+# Runs on every push and pull request.
+#
+# - python: checks the reference data and the Python tool, then fetches the original sources
+#   (National Academies DRI tables on NCBI, USDA FoodData Central) and compares them live.
+# - swift: builds the Scoop package for the iOS simulator and runs its tests, including a live
+#   comparison of Scoop's FDC parser with USDA's published food records.
+#
+# There are no saved copies of the sources: if NCBI or USDA is down, the run fails.
+# Add a free USDA API key as the repository secret FDC_API_KEY (https://fdc.nal.usda.gov/api-key-signup);
+# without it the tests fall back to USDA's DEMO_KEY, which is heavily rate-limited.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Reference data + live source check
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: python
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[test]'
+      - name: Validate data and run offline tests
+        run: |
+          python -m scoop_ref validate
+          pytest -v
+      - name: Compare with the original sources (live)
+        env:
+          FDC_API_KEY: ${{ secrets.FDC_API_KEY }}
+        run: pytest -v -m live -s
+
+  swift:
+    name: Swift package tests (iOS simulator)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick an iPhone simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          d = json.load(sys.stdin)["devices"]
+          rts = sorted((rt for rt in d if "iOS" in rt), reverse=True)
+          print(next(dev["udid"] for rt in rts for dev in d[rt] if dev["name"].startswith("iPhone")))')
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl list devices available | grep "$UDID"
+      - name: Build and test
+        env:
+          # xcodebuild passes TEST_RUNNER_* variables to the tests with the prefix removed.
+          TEST_RUNNER_FDC_API_KEY: ${{ secrets.FDC_API_KEY }}
+        run: |
+          set -o pipefail
+          xcodebuild test -scheme Scoop -destination "id=${{ steps.sim.outputs.udid }}" | tee xcodebuild.log | grep -E "error:|warning: unre|Test Case|Executed|\*\* TEST" || true
+          grep -q "\*\* TEST SUCCEEDED \*\*" xcodebuild.log

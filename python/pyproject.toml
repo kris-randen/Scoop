@@ -20,3 +20,5 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["live: fetches the original sources over the network (National Academies tables, USDA FoodData Central)"]
+addopts = "-m 'not live'"

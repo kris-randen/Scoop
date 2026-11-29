@@ -33,5 +33,10 @@ def build_bundle(ref: ReferenceData) -> dict:
     }
 
 
+def bundle_path(ref: ReferenceData):
+    """Where the bundle lives: inside the Swift target so SwiftPM ships it as a resource."""
+    return ref.data_dir.parent / "Sources" / "Scoop" / "Resources" / "scoop-reference.json"
+
+
 def bundle_text(ref: ReferenceData) -> str:
     return json.dumps(build_bundle(ref), indent=1, ensure_ascii=False, sort_keys=False) + "\n"
