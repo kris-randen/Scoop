@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "scoop-ref"
 version = "0.1.0"
 description = "Loader, lookups and checks for Scoop's language-neutral nutrition reference data (nutrients, DRI tables, daily values)."
-requires-python = ">=3.10"
+requires-python = ">=3.9"
 dependencies = []
 
 [project.optional-dependencies]
