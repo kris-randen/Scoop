@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "id": "iom_1997_ca_p_mg_d_f",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Calcium, Phosphorus, Magnesium, Vitamin D, and Fluoride.",
+      "year": 1997,
+      "publisher": "National Academy Press",
+      "doi": "10.17226/5776",
+      "notes": "Phosphorus, magnesium and fluoride values. Calcium and vitamin D superseded in 2011."
+    },
+    {
+      "id": "iom_1998_b_vitamins",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Thiamin, Riboflavin, Niacin, Vitamin B6, Folate, Vitamin B12, Pantothenic Acid, Biotin, and Choline.",
+      "year": 1998,
+      "publisher": "National Academy Press",
+      "doi": "10.17226/6015",
+      "notes": ""
+    },
+    {
+      "id": "iom_2000_antioxidants",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Vitamin C, Vitamin E, Selenium, and Carotenoids.",
+      "year": 2000,
+      "publisher": "National Academy Press",
+      "doi": "10.17226/9810",
+      "notes": ""
+    },
+    {
+      "id": "iom_2001_micronutrients",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and Zinc.",
+      "year": 2001,
+      "publisher": "National Academy Press",
+      "doi": "10.17226/10026",
+      "notes": ""
+    },
+    {
+      "id": "iom_2005_water_electrolytes",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate.",
+      "year": 2005,
+      "publisher": "National Academies Press",
+      "doi": "10.17226/10925",
+      "notes": "Water and chloride values. Sodium and potassium superseded in 2019."
+    },
+    {
+      "id": "iom_2005_macronutrients",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids.",
+      "year": 2005,
+      "publisher": "National Academies Press",
+      "doi": "10.17226/10490",
+      "notes": "Energy (EER) superseded in 2023."
+    },
+    {
+      "id": "iom_2011_calcium_vitamin_d",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Calcium and Vitamin D.",
+      "year": 2011,
+      "publisher": "National Academies Press",
+      "doi": "10.17226/13050",
+      "notes": ""
+    },
+    {
+      "id": "nasem_2019_sodium_potassium",
+      "citation": "National Academies of Sciences, Engineering, and Medicine. Dietary Reference Intakes for Sodium and Potassium.",
+      "year": 2019,
+      "publisher": "National Academies Press",
+      "doi": "10.17226/25353",
+      "notes": "Introduces the sodium CDRR; removes the sodium UL; revises potassium AIs."
+    },
+    {
+      "id": "nasem_2023_energy",
+      "citation": "National Academies of Sciences, Engineering, and Medicine. Dietary Reference Intakes for Energy.",
+      "year": 2023,
+      "publisher": "National Academies Press",
+      "doi": "10.17226/26818",
+      "notes": "EER equations; not tabulated in v0."
+    },
+    {
+      "id": "nasem_dri_summary_tables",
+      "citation": "National Academies. Dietary Reference Intakes summary tables (Appendix J of the 2019 Sodium and Potassium report), NCBI Bookshelf NBK545442.",
+      "year": 2019,
+      "publisher": "National Academies Press",
+      "doi": null,
+      "notes": "Transcription source used to check values: https://www.ncbi.nlm.nih.gov/books/NBK545442/"
+    },
+    {
+      "id": "health_canada_dri_tables",
+      "citation": "Health Canada. Dietary Reference Intakes Tables: reference values for elements, vitamins and macronutrients.",
+      "year": null,
+      "publisher": "Health Canada",
+      "doi": null,
+      "notes": "Secondary transcription check: https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables.html"
+    },
+    {
+      "id": "fda_2016_daily_values",
+      "citation": "U.S. Food and Drug Administration. Food Labeling: Revision of the Nutrition and Supplement Facts Labels. 81 FR 33742; 21 CFR 101.9(c)(8)(iv) and (c)(9).",
+      "year": 2016,
+      "publisher": "Federal Register",
+      "doi": null,
+      "notes": "Daily Values for adults and children >= 4 years."
+    },
+    {
+      "id": "scoop_legacy_swift_v0",
+      "citation": "Scoop Swift package, Sources/Scoop/Models/Nutrients/RequiredIntakes.swift and NutrientProfile.swift (Profiles.profile) at commit c450488.",
+      "year": 2024,
+      "publisher": "github.com/kris-randen/Scoop",
+      "doi": null,
+      "notes": "Legacy values reproduced exactly for NQI-legacy compatibility."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+nutrient_id,value,unit,source_id,status,note
+vitamin_a,900,ug,fda_2016_daily_values,from_memory,
+vitamin_c,90,mg,fda_2016_daily_values,from_memory,
+vitamin_d,20,ug,fda_2016_daily_values,from_memory,
+vitamin_e,15,mg,fda_2016_daily_values,from_memory,
+vitamin_k,120,ug,fda_2016_daily_values,from_memory,
+thiamin,1.2,mg,fda_2016_daily_values,from_memory,
+riboflavin,1.3,mg,fda_2016_daily_values,from_memory,
+niacin,16,mg,fda_2016_daily_values,from_memory,
+vitamin_b6,1.7,mg,fda_2016_daily_values,from_memory,
+folate,400,ug,fda_2016_daily_values,from_memory,
+vitamin_b12,2.4,ug,fda_2016_daily_values,from_memory,
+biotin,30,ug,fda_2016_daily_values,from_memory,
+pantothenic_acid,5,mg,fda_2016_daily_values,from_memory,
+choline,550,mg,fda_2016_daily_values,from_memory,
+calcium,1300,mg,fda_2016_daily_values,from_memory,
+chloride,2.3,g,fda_2016_daily_values,from_memory,FDA DV is 2300 mg; stored in g to match the nutrient's unit.
+chromium,35,ug,fda_2016_daily_values,from_memory,
+copper,900,ug,fda_2016_daily_values,from_memory,FDA DV is 0.9 mg; stored in ug.
+iodine,150,ug,fda_2016_daily_values,from_memory,
+iron,18,mg,fda_2016_daily_values,from_memory,
+magnesium,420,mg,fda_2016_daily_values,from_memory,
+manganese,2.3,mg,fda_2016_daily_values,from_memory,
+molybdenum,45,ug,fda_2016_daily_values,from_memory,
+phosphorus,1250,mg,fda_2016_daily_values,from_memory,
+potassium,4700,mg,fda_2016_daily_values,from_memory,Set in 2016 from the 2005 AI; not updated after the 2019 DRI revision.
+selenium,55,ug,fda_2016_daily_values,from_memory,
+sodium,2300,mg,fda_2016_daily_values,from_memory,Matches the 2019 CDRR for 14+ y.
+zinc,11,mg,fda_2016_daily_values,from_memory,
+total_fat,78,g,fda_2016_daily_values,from_memory,
+saturated_fat,20,g,fda_2016_daily_values,from_memory,
+cholesterol,300,mg,fda_2016_daily_values,from_memory,
+carbohydrate,275,g,fda_2016_daily_values,from_memory,
+fiber,28,g,fda_2016_daily_values,from_memory,
+protein,50,g,fda_2016_daily_values,from_memory,DV applies to labels; %DV for protein is optional unless a claim is made.

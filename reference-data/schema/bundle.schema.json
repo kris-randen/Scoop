@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kris-randen/Scoop/reference-data/schema/bundle.schema.json",
+  "title": "Scoop reference data bundle",
+  "type": "object",
+  "required": ["format", "schema_version", "nutrients", "life_stages", "sources", "reference_values", "amdr", "daily_value_profiles", "daily_values"],
+  "properties": {
+    "format": {"const": "scoop-reference-bundle/0.1"},
+    "schema_version": {"type": "string"},
+    "nutrients": {"type": "array", "items": {
+      "type": "object",
+      "required": ["id", "name", "category", "unit", "fdc_nutrient_ids"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "name": {"type": "string"},
+        "category": {"enum": ["energy", "macronutrient", "fatty_acid", "vitamin", "mineral", "other"]},
+        "unit": {"enum": ["g", "mg", "ug", "L", "kcal"]},
+        "fdc_nutrient_ids": {"type": "array", "items": {"type": "integer"}},
+        "fdc_unit": {"enum": ["G", "MG", "UG", "KCAL", null]},
+        "legacy_swift_symbol": {"type": ["string", "null"]},
+        "legacy_nqi_role": {"enum": ["required", "limited", "required_and_restricted", null]},
+        "notes": {"type": "string"}
+      }}},
+    "life_stages": {"type": "array", "items": {
+      "type": "object",
+      "required": ["id", "label", "sex", "physiological_state", "age_months_min", "age_months_max"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "sex": {"enum": ["any", "male", "female"]},
+        "physiological_state": {"enum": ["none", "pregnancy", "lactation"]},
+        "age_months_min": {"type": "integer", "minimum": 0},
+        "age_months_max": {"type": ["integer", "null"]}
+      }}},
+    "sources": {"type": "array", "items": {"type": "object", "required": ["id", "citation"]}},
+    "reference_values": {"type": "array", "items": {
+      "type": "object",
+      "required": ["nutrient_id", "life_stage_id", "kind", "value", "unit", "basis", "source_id", "status"],
+      "properties": {
+        "kind": {"enum": ["RDA", "AI", "EAR", "UL", "CDRR"]},
+        "value": {"type": ["number", "null"], "description": "null means ND (not determinable) in the source"},
+        "status": {"enum": ["checked", "from_memory", "interpretation", "legacy", "guess"]}
+      }}},
+    "amdr": {"type": "array", "items": {"type": "object", "required": ["nutrient_id", "life_stage_id", "low_pct_energy", "high_pct_energy", "source_id", "status"]}},
+    "daily_value_profiles": {"type": "array", "items": {"type": "object", "required": ["id", "energy_basis_kcal", "source_id"]}},
+    "daily_values": {"type": "array", "items": {"type": "object", "required": ["profile_id", "nutrient_id", "value", "unit", "source_id", "status"]}}
+  }
+}
