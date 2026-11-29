@@ -9,7 +9,7 @@ pip install -e '.[test]'       # or: export PYTHONPATH=src
 python -m scoop_ref validate   # integrity checks
 python -m scoop_ref lookup --age-years 34 --sex female
 python -m scoop_ref lookup --age-years 28 --sex female --state pregnancy
-python -m scoop_ref bundle     # rebuild reference-data/build/scoop-reference.json
+python -m scoop_ref bundle     # rebuild Sources/Scoop/Resources/scoop-reference.json
 python -m scoop_ref legacy     # re-extract the Swift DRI table and diff it
 pytest
 ```
