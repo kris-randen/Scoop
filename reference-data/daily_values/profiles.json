@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1.0",
+  "profiles": [
+    {
+      "id": "fda_2016",
+      "label": "FDA Daily Values (adults and children >= 4 y)",
+      "energy_basis_kcal": 2000,
+      "applies_to": "adults_and_children_4y_plus",
+      "source_id": "fda_2016_daily_values",
+      "file": "fda_2016.csv",
+      "notes": "Label reference values, not DRIs. Values from memory pending a check against 21 CFR 101.9."
+    },
+    {
+      "id": "scoop_legacy_v0",
+      "label": "Scoop legacy daily values (Profiles.profile)",
+      "energy_basis_kcal": 2000,
+      "applies_to": "legacy_nqi",
+      "source_id": "scoop_legacy_swift_v0",
+      "file": "scoop_legacy_v0.csv",
+      "notes": "Exact copy of the Swift DV profile that legacy NQI divides by. A mix of FDA DVs, adult male DRIs and unsourced values; kept only to reproduce NQI-legacy."
+    }
+  ]
+}

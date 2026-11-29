@@ -1,0 +1,12 @@
+life_stage_id,nutrient_id,legacy_value,cited_value,cited_kind,finding
+infant_0_6m,iron,30,0.27,AI,differs
+infant_7_12m,vitamin_c,40,50,AI,differs
+female_gt70y,vitamin_d,15,20,RDA,differs
+infant_7_12m,vitamin_e,4,5,AI,differs
+infant_7_12m,vitamin_k,2,2.5,AI,differs
+female_gt70y,alpha_linolenic_acid,,1.1,AI,missing in legacy
+female_gt70y,carbohydrate,,130,RDA,missing in legacy
+female_gt70y,fiber,,21,AI,missing in legacy
+female_gt70y,linoleic_acid,,11,AI,missing in legacy
+female_gt70y,protein,,46,RDA,missing in legacy
+female_gt70y,water,,2.7,AI,missing in legacy

@@ -1,0 +1,335 @@
+{
+  "schema_version": "0.1.0",
+  "age_interval_convention": "Half-open [age_months_min, age_months_max) in completed months; age_months_max null means no upper bound. 'X-Y y' in the source tables is read as from the Xth birthday up to, not including, the (Y+1)th birthday.",
+  "notes": [
+    "Source tables do not split infants and children 1-8 y by sex; the legacy Swift table duplicated those rows under male and female.",
+    "Source tables label the youngest pregnancy/lactation band '<=18 y'; values are only defined from 14 y, so 168 months is used as the lower bound.",
+    "Legacy Demography.AgeGroup.calculate maps 0...6 months to baby, 7...12 to infant, 13...36 to toddler, 37...96 to child, and so on. That places a child of 36-47 months in 'child' (4-8 y) rather than 'toddler' (1-3 y), and similar one-month-early shifts at each boundary. This file uses the source tables' convention instead."
+  ],
+  "life_stages": [
+    {
+      "id": "infant_0_6m",
+      "label": "0-6 mo",
+      "sex": "any",
+      "physiological_state": "none",
+      "age_months_min": 0,
+      "age_months_max": 6,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "baby"
+        },
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "baby"
+        }
+      ]
+    },
+    {
+      "id": "infant_7_12m",
+      "label": "7-12 mo",
+      "sex": "any",
+      "physiological_state": "none",
+      "age_months_min": 6,
+      "age_months_max": 12,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "infant"
+        },
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "infant"
+        }
+      ]
+    },
+    {
+      "id": "child_1_3y",
+      "label": "1-3 y",
+      "sex": "any",
+      "physiological_state": "none",
+      "age_months_min": 12,
+      "age_months_max": 48,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "toddler"
+        },
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "toddler"
+        }
+      ]
+    },
+    {
+      "id": "child_4_8y",
+      "label": "4-8 y",
+      "sex": "any",
+      "physiological_state": "none",
+      "age_months_min": 48,
+      "age_months_max": 108,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "child"
+        },
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "child"
+        }
+      ]
+    },
+    {
+      "id": "male_9_13y",
+      "label": "Males 9-13 y",
+      "sex": "male",
+      "physiological_state": "none",
+      "age_months_min": 108,
+      "age_months_max": 168,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "preteen"
+        }
+      ]
+    },
+    {
+      "id": "male_14_18y",
+      "label": "Males 14-18 y",
+      "sex": "male",
+      "physiological_state": "none",
+      "age_months_min": 168,
+      "age_months_max": 228,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "teen"
+        }
+      ]
+    },
+    {
+      "id": "male_19_30y",
+      "label": "Males 19-30 y",
+      "sex": "male",
+      "physiological_state": "none",
+      "age_months_min": 228,
+      "age_months_max": 372,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "adult"
+        }
+      ]
+    },
+    {
+      "id": "male_31_50y",
+      "label": "Males 31-50 y",
+      "sex": "male",
+      "physiological_state": "none",
+      "age_months_min": 372,
+      "age_months_max": 612,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "middle"
+        }
+      ]
+    },
+    {
+      "id": "male_51_70y",
+      "label": "Males 51-70 y",
+      "sex": "male",
+      "physiological_state": "none",
+      "age_months_min": 612,
+      "age_months_max": 852,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "old"
+        }
+      ]
+    },
+    {
+      "id": "male_gt70y",
+      "label": "Males >70 y",
+      "sex": "male",
+      "physiological_state": "none",
+      "age_months_min": 852,
+      "age_months_max": null,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "male",
+          "age_group": "senior"
+        }
+      ]
+    },
+    {
+      "id": "female_9_13y",
+      "label": "Females 9-13 y",
+      "sex": "female",
+      "physiological_state": "none",
+      "age_months_min": 108,
+      "age_months_max": 168,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "preteen"
+        }
+      ]
+    },
+    {
+      "id": "female_14_18y",
+      "label": "Females 14-18 y",
+      "sex": "female",
+      "physiological_state": "none",
+      "age_months_min": 168,
+      "age_months_max": 228,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "teen"
+        }
+      ]
+    },
+    {
+      "id": "female_19_30y",
+      "label": "Females 19-30 y",
+      "sex": "female",
+      "physiological_state": "none",
+      "age_months_min": 228,
+      "age_months_max": 372,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "adult"
+        }
+      ]
+    },
+    {
+      "id": "female_31_50y",
+      "label": "Females 31-50 y",
+      "sex": "female",
+      "physiological_state": "none",
+      "age_months_min": 372,
+      "age_months_max": 612,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "middle"
+        }
+      ]
+    },
+    {
+      "id": "female_51_70y",
+      "label": "Females 51-70 y",
+      "sex": "female",
+      "physiological_state": "none",
+      "age_months_min": 612,
+      "age_months_max": 852,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "old"
+        }
+      ]
+    },
+    {
+      "id": "female_gt70y",
+      "label": "Females >70 y",
+      "sex": "female",
+      "physiological_state": "none",
+      "age_months_min": 852,
+      "age_months_max": null,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "female",
+          "age_group": "senior"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_14_18y",
+      "label": "Pregnancy <=18 y",
+      "sex": "female",
+      "physiological_state": "pregnancy",
+      "age_months_min": 168,
+      "age_months_max": 228,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "pregnant",
+          "age_group": "teen"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_19_30y",
+      "label": "Pregnancy 19-30 y",
+      "sex": "female",
+      "physiological_state": "pregnancy",
+      "age_months_min": 228,
+      "age_months_max": 372,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "pregnant",
+          "age_group": "adult"
+        }
+      ]
+    },
+    {
+      "id": "pregnancy_31_50y",
+      "label": "Pregnancy 31-50 y",
+      "sex": "female",
+      "physiological_state": "pregnancy",
+      "age_months_min": 372,
+      "age_months_max": 612,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "pregnant",
+          "age_group": "middle"
+        }
+      ]
+    },
+    {
+      "id": "lactation_14_18y",
+      "label": "Lactation <=18 y",
+      "sex": "female",
+      "physiological_state": "lactation",
+      "age_months_min": 168,
+      "age_months_max": 228,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "lactating",
+          "age_group": "teen"
+        }
+      ]
+    },
+    {
+      "id": "lactation_19_30y",
+      "label": "Lactation 19-30 y",
+      "sex": "female",
+      "physiological_state": "lactation",
+      "age_months_min": 228,
+      "age_months_max": 372,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "lactating",
+          "age_group": "adult"
+        }
+      ]
+    },
+    {
+      "id": "lactation_31_50y",
+      "label": "Lactation 31-50 y",
+      "sex": "female",
+      "physiological_state": "lactation",
+      "age_months_min": 372,
+      "age_months_max": 612,
+      "legacy_swift": [
+        {
+          "gender_and_life_stage": "lactating",
+          "age_group": "middle"
+        }
+      ]
+    }
+  ]
+}

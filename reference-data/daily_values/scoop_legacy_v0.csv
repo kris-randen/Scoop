@@ -1,0 +1,44 @@
+nutrient_id,value,unit,source_id,status,note
+vitamin_a,900,ug,scoop_legacy_swift_v0,legacy,
+vitamin_c,90,mg,scoop_legacy_swift_v0,legacy,
+vitamin_d,20,ug,scoop_legacy_swift_v0,legacy,
+vitamin_e,15,mg,scoop_legacy_swift_v0,legacy,
+vitamin_k,120,ug,scoop_legacy_swift_v0,legacy,
+thiamin,1.2,mg,scoop_legacy_swift_v0,legacy,
+riboflavin,1.3,mg,scoop_legacy_swift_v0,legacy,
+niacin,16,mg,scoop_legacy_swift_v0,legacy,
+vitamin_b6,1.7,mg,scoop_legacy_swift_v0,legacy,
+folate,400,ug,scoop_legacy_swift_v0,legacy,
+vitamin_b12,2.4,ug,scoop_legacy_swift_v0,legacy,
+pantothenic_acid,5,mg,scoop_legacy_swift_v0,legacy,
+biotin,30,ug,scoop_legacy_swift_v0,legacy,
+choline,550,mg,scoop_legacy_swift_v0,legacy,
+calcium,1300,mg,scoop_legacy_swift_v0,legacy,
+chromium,35,ug,scoop_legacy_swift_v0,legacy,
+copper,900,ug,scoop_legacy_swift_v0,legacy,
+fluoride,4,mg,scoop_legacy_swift_v0,legacy,No FDA DV for fluoride; equals the adult male AI.
+iodine,150,ug,scoop_legacy_swift_v0,legacy,
+iron,18,mg,scoop_legacy_swift_v0,legacy,
+magnesium,420,mg,scoop_legacy_swift_v0,legacy,
+manganese,2.3,mg,scoop_legacy_swift_v0,legacy,
+molybdenum,45,ug,scoop_legacy_swift_v0,legacy,
+phosphorus,1250,mg,scoop_legacy_swift_v0,legacy,
+selenium,55,ug,scoop_legacy_swift_v0,legacy,
+zinc,11,mg,scoop_legacy_swift_v0,legacy,
+potassium,4700,mg,scoop_legacy_swift_v0,legacy,
+sodium,2300,mg,scoop_legacy_swift_v0,legacy,Matches FDA DV; legacy NQI treats sodium as 'limit'.
+chloride,2.3,g,scoop_legacy_swift_v0,legacy,
+water,3.7,L,scoop_legacy_swift_v0,legacy,Legacy stored 3700 with unit gm; converted to 3.7 L. Equals the adult male AI.
+carbohydrate,130,g,scoop_legacy_swift_v0,legacy,FDA DV is 275 g; legacy uses the RDA of 130 g.
+total_sugars,20,g,scoop_legacy_swift_v0,legacy,No DV for total sugars (FDA DV is 50 g added sugars). 20 g source unknown.
+total_fat,78,g,scoop_legacy_swift_v0,legacy,
+fiber,38,g,scoop_legacy_swift_v0,legacy,FDA DV is 28 g; legacy uses the adult male AI of 38 g.
+linoleic_acid,17,g,scoop_legacy_swift_v0,legacy,No FDA DV; equals adult male AI.
+alpha_linolenic_acid,1.6,g,scoop_legacy_swift_v0,legacy,No FDA DV; equals adult male AI.
+protein,56,g,scoop_legacy_swift_v0,legacy,FDA DV is 50 g; legacy uses the adult male RDA of 56 g.
+energy,2000,kcal,scoop_legacy_swift_v0,legacy,Reference energy (Constants.DRI.energy); NQI scales foods to this.
+cholesterol,300,mg,scoop_legacy_swift_v0,legacy,
+saturated_fat,13,g,scoop_legacy_swift_v0,legacy,"FDA DV is 20 g; 13 g matches roughly 6% of 2000 kcal (AHA guidance), source unrecorded."
+trans_fat,2,g,scoop_legacy_swift_v0,legacy,No FDA DV or DRI; 2 g source unknown.
+epa,0.5,g,scoop_legacy_swift_v0,legacy,No FDA DV or DRI; 0.5 g source unknown.
+dha,0.5,g,scoop_legacy_swift_v0,legacy,No FDA DV or DRI; 0.5 g source unknown.
