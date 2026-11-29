@@ -1,4 +1,4 @@
-# Runs on every push and pull request.
+# Runs on every push (any branch) and on demand.
 #
 # - python: checks the reference data and the Python tool, then fetches the original sources
 #   (National Academies DRI tables on NCBI, USDA FoodData Central) and compares them live.
@@ -12,8 +12,7 @@
 name: CI
 
 on:
-  push:
-  pull_request:
+  push:            # every branch; a PR's checks come from the push to its branch
   workflow_dispatch:
 
 concurrency:
