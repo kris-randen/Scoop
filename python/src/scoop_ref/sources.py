@@ -188,8 +188,48 @@ def _number(text: str) -> tuple[Optional[float], bool, bool]:
     return float(m.group(1)), is_ai, True
 
 
+CDRR_GROUPS = {
+    "children 1-3": ["child_1_3y"],
+    "children 4-8": ["child_4_8y"],
+    "9-13": ["male_9_13y", "female_9_13y"],
+    "14-18": ["male_14_18y", "female_14_18y"],
+    "19": [f"{s}_{b}" for s in ("male", "female") for b in ("19_30y", "31_50y", "51_70y", "gt70y")],
+}
+
+
+def parse_cdrr_table(page: str) -> list[SourceValue]:
+    """appJ_tab7 is prose-like: 'Sodium | Children, 1–3 y | Reduce intakes if above 1,200 mg/day'."""
+    p = _TableParser()
+    p.feed(page)
+    out: list[SourceValue] = []
+    for r in p.rows:
+        text = " | ".join(c[1] for c in r)
+        norm = re.sub(r"[\u2013\u2014\u2212]", "-", text).lower().replace(" ", "")
+        m = re.search(r"above(\d[\d,\s]*)mg", re.sub(r"[\u2013\u2014\u2212]", "-", text).lower().replace(" ", ""))
+        if not m:
+            continue
+        value = float(m.group(1).replace(",", ""))
+        if "children" in norm and "1-3" in norm:
+            key = "children 1-3"
+        elif "children" in norm and "4-8" in norm:
+            key = "children 4-8"
+        elif "9-13" in norm:
+            key = "9-13"
+        elif "14-18" in norm:
+            key = "14-18"
+        elif "19" in norm:
+            key = "19"
+        else:
+            continue
+        for stage in CDRR_GROUPS[key]:
+            out.append(SourceValue("appJ_tab7", "sodium", stage, "CDRR", value, text))
+    return out
+
+
 def parse_nasem_table(table_id: str, page: str, catalog_units: dict[str, str]) -> list[SourceValue]:
     kind = NASEM_TABLES[table_id]
+    if kind == "CDRR":
+        return parse_cdrr_table(page)
     p = _TableParser()
     p.feed(page)
     rows = p.rows

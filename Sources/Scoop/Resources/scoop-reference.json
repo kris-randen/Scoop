@@ -10,7 +10,7 @@
    "fdc_nutrient_ids": [
     1008
    ],
-   "fdc_unit": "KCAL",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.energy",
    "legacy_nqi_role": "required",
    "notes": "No RDA; Estimated Energy Requirement (EER) is equation-based (NASEM 2023) and is not tabulated here."
@@ -23,7 +23,7 @@
    "fdc_nutrient_ids": [
     1003
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.protein",
    "legacy_nqi_role": "required",
    "notes": "RDA tabulated in g/d for reference body weights; underlying RDA is 0.8 g/kg/d for adults."
@@ -36,7 +36,7 @@
    "fdc_nutrient_ids": [
     1005
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.carbs",
    "legacy_nqi_role": "limited",
    "notes": "Legacy NQI weight is 0 if the food has any fiber, else -29."
@@ -49,7 +49,7 @@
    "fdc_nutrient_ids": [
     1079
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.fiber",
    "legacy_nqi_role": "required",
    "notes": "DRI is for total fiber; FDC 1079 is total dietary fiber (method-dependent)."
@@ -62,7 +62,7 @@
    "fdc_nutrient_ids": [
     2000
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.sugar",
    "legacy_nqi_role": "limited",
    "notes": "No DRI. Legacy NQI weight is 0 if the food has any fiber, else -29. FDA DV exists only for added sugars (50 g), which FDC 2000 is not."
@@ -75,7 +75,7 @@
    "fdc_nutrient_ids": [
     1004
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.fats",
    "legacy_nqi_role": "required_and_restricted",
    "notes": "Legacy code lists fats in BOTH Nutrient.required and Nutrient.restricted. AI exists for infants only; AMDR otherwise."
@@ -88,7 +88,7 @@
    "fdc_nutrient_ids": [
     1051
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.water",
    "legacy_nqi_role": "required",
    "notes": "DRI is total water (food + beverages) in L/d. Legacy DV used 3700 in grams; FDC reports g per 100 g food (1 L ~ 1000 g)."
@@ -101,7 +101,7 @@
    "fdc_nutrient_ids": [
     1278
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.epa",
    "legacy_nqi_role": "required",
    "notes": "No DRI. Legacy DV 0.5 g has no recorded source."
@@ -114,7 +114,7 @@
    "fdc_nutrient_ids": [
     1272
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.dha",
    "legacy_nqi_role": "required",
    "notes": "No DRI. Legacy DV 0.5 g has no recorded source."
@@ -127,7 +127,7 @@
    "fdc_nutrient_ids": [
     1269
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.linoleicAcid",
    "legacy_nqi_role": "limited",
    "notes": ""
@@ -140,7 +140,7 @@
    "fdc_nutrient_ids": [
     1270
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.aLinoleicAcid",
    "legacy_nqi_role": "limited",
    "notes": "Legacy Swift names this 'aLinoleicAcid' / 'Omega-6 a-LA'. ALA is an omega-3 fatty acid; the legacy label is wrong."
@@ -153,7 +153,7 @@
    "fdc_nutrient_ids": [
     1258
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.saturatedFat",
    "legacy_nqi_role": "limited",
    "notes": "No DRI value (keep as low as possible within an adequate diet)."
@@ -166,7 +166,7 @@
    "fdc_nutrient_ids": [
     1257
    ],
-   "fdc_unit": "G",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.transFat",
    "legacy_nqi_role": "limited",
    "notes": "No DRI value (keep as low as possible within an adequate diet)."
@@ -179,7 +179,7 @@
    "fdc_nutrient_ids": [
     1253
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Macro.cholesterol",
    "legacy_nqi_role": "limited",
    "notes": "No DRI value (keep as low as possible within an adequate diet)."
@@ -192,7 +192,7 @@
    "fdc_nutrient_ids": [
     1106
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.a",
    "legacy_nqi_role": "required",
    "notes": "RDA/AI in ug retinol activity equivalents. UL applies to preformed vitamin A (retinol) only. IU form (FDC 1104) intentionally not a separate nutrient."
@@ -205,7 +205,7 @@
    "fdc_nutrient_ids": [
     1162
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.c",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -218,7 +218,7 @@
    "fdc_nutrient_ids": [
     1114
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.d",
    "legacy_nqi_role": "required",
    "notes": "1 ug = 40 IU. IU form (FDC 1110) intentionally not a separate nutrient."
@@ -231,7 +231,7 @@
    "fdc_nutrient_ids": [
     1109
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.e",
    "legacy_nqi_role": "required",
    "notes": "UL applies to any form of supplemental alpha-tocopherol."
@@ -244,7 +244,7 @@
    "fdc_nutrient_ids": [
     1185
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.k",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -257,7 +257,7 @@
    "fdc_nutrient_ids": [
     1165
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b1",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -270,7 +270,7 @@
    "fdc_nutrient_ids": [
     1166
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b2",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -283,7 +283,7 @@
    "fdc_nutrient_ids": [
     1167
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b3",
    "legacy_nqi_role": "required",
    "notes": "RDA in mg niacin equivalents (NE); 0-6 mo AI is preformed niacin. UL applies to synthetic forms from supplements/fortified food. FDC 1167 is preformed niacin, not NE."
@@ -296,7 +296,7 @@
    "fdc_nutrient_ids": [
     1170
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b5",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -309,7 +309,7 @@
    "fdc_nutrient_ids": [
     1175
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b6",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -322,7 +322,7 @@
    "fdc_nutrient_ids": [
     1176
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b7",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -335,7 +335,7 @@
    "fdc_nutrient_ids": [
     1177
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b9",
    "legacy_nqi_role": "required",
    "notes": "RDA in ug dietary folate equivalents. UL applies to synthetic folic acid. FDC 1177 is 'Folate, total' (not DFE); DFE is FDC 1190."
@@ -348,7 +348,7 @@
    "fdc_nutrient_ids": [
     1178
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b12",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -361,7 +361,7 @@
    "fdc_nutrient_ids": [
     1180
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Vitamin.b4",
    "legacy_nqi_role": "required",
    "notes": "Not a vitamin strictly; legacy code calls it B4."
@@ -374,7 +374,7 @@
    "fdc_nutrient_ids": [
     1087
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Ca",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -387,7 +387,7 @@
    "fdc_nutrient_ids": [
     1088
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Cl",
    "legacy_nqi_role": "required",
    "notes": "FDC reports chlorine in mg per 100 g; DRI is g/d."
@@ -400,7 +400,7 @@
    "fdc_nutrient_ids": [
     1096
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Cr",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -413,7 +413,7 @@
    "fdc_nutrient_ids": [
     1098
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Cu",
    "legacy_nqi_role": "required",
    "notes": "FDC reports copper in mg."
@@ -426,7 +426,7 @@
    "fdc_nutrient_ids": [
     1099
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.F",
    "legacy_nqi_role": "required",
    "notes": "FDC reports fluoride in ug."
@@ -439,7 +439,7 @@
    "fdc_nutrient_ids": [
     1100
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.I",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -452,7 +452,7 @@
    "fdc_nutrient_ids": [
     1089
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Fe",
    "legacy_nqi_role": "required",
    "notes": "RDA for vegetarians is ~1.8x (not encoded yet)."
@@ -465,7 +465,7 @@
    "fdc_nutrient_ids": [
     1090
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Mg",
    "legacy_nqi_role": "required",
    "notes": "UL applies to supplemental/pharmacological magnesium only, not food."
@@ -478,7 +478,7 @@
    "fdc_nutrient_ids": [
     1101
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Mn",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -491,7 +491,7 @@
    "fdc_nutrient_ids": [
     1102
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Mo",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -504,7 +504,7 @@
    "fdc_nutrient_ids": [
     1091
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.P",
    "legacy_nqi_role": "required",
    "notes": "Source tables give the UL in g/d; stored here in mg."
@@ -517,7 +517,7 @@
    "fdc_nutrient_ids": [
     1092
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.K",
    "legacy_nqi_role": "required",
    "notes": "2019 update: AI revised; no UL."
@@ -530,7 +530,7 @@
    "fdc_nutrient_ids": [
     1103
    ],
-   "fdc_unit": "UG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Se",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -543,7 +543,7 @@
    "fdc_nutrient_ids": [
     1093
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Na",
    "legacy_nqi_role": "limited",
    "notes": "2019 update: UL removed; Chronic Disease Risk Reduction intake (CDRR) added. Legacy treats sodium as 'limit'."
@@ -556,7 +556,7 @@
    "fdc_nutrient_ids": [
     1095
    ],
-   "fdc_unit": "MG",
+   "fdc_unit": null,
    "legacy_swift_symbol": "Nutrient.Micro.Mineral.Zn",
    "legacy_nqi_role": "required",
    "notes": ""
@@ -16183,8 +16183,8 @@
    "unit": "mg",
    "basis": "total",
    "source_id": "nasem_2019_sodium_potassium",
-   "status": "checked",
-   "note": "Reduce intakes if above this level."
+   "status": "interpretation",
+   "note": "Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level."
   },
   {
    "nutrient_id": "sodium",
@@ -16194,8 +16194,8 @@
    "unit": "mg",
    "basis": "total",
    "source_id": "nasem_2019_sodium_potassium",
-   "status": "checked",
-   "note": "Reduce intakes if above this level."
+   "status": "interpretation",
+   "note": "Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level."
   },
   {
    "nutrient_id": "sodium",
@@ -16205,8 +16205,8 @@
    "unit": "mg",
    "basis": "total",
    "source_id": "nasem_2019_sodium_potassium",
-   "status": "checked",
-   "note": "Reduce intakes if above this level."
+   "status": "interpretation",
+   "note": "Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level."
   },
   {
    "nutrient_id": "sodium",
@@ -16216,8 +16216,8 @@
    "unit": "mg",
    "basis": "total",
    "source_id": "nasem_2019_sodium_potassium",
-   "status": "checked",
-   "note": "Reduce intakes if above this level."
+   "status": "interpretation",
+   "note": "Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level."
   },
   {
    "nutrient_id": "sodium",
@@ -16227,8 +16227,8 @@
    "unit": "mg",
    "basis": "total",
    "source_id": "nasem_2019_sodium_potassium",
-   "status": "checked",
-   "note": "Reduce intakes if above this level."
+   "status": "interpretation",
+   "note": "Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level."
   },
   {
    "nutrient_id": "sodium",
@@ -16238,8 +16238,8 @@
    "unit": "mg",
    "basis": "total",
    "source_id": "nasem_2019_sodium_potassium",
-   "status": "checked",
-   "note": "Reduce intakes if above this level."
+   "status": "interpretation",
+   "note": "Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level."
   },
   {
    "nutrient_id": "zinc",

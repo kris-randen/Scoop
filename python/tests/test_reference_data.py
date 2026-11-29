@@ -125,3 +125,16 @@ def test_nasem_table_parser_on_sample_html():
     assert rows[("calcium", "pregnancy_14_18y")].value == 1300
     t = {(v.nutrient_id, v.life_stage_id): v for v in parse_nasem_table("appJ_tab3", page, {"calcium": "mg", "choline": "mg"})}
     assert t[("calcium", "infant_0_6m")].kind == "AI" and t[("calcium", "male_19_30y")].kind == "RDA"
+
+
+def test_cdrr_parser_on_sample_html():
+    from scoop_ref.sources import parse_nasem_table
+    page = """<table><thead><tr><th>Nutrient</th><th>Life-Stage Group</th><th>CDRR</th></tr></thead><tbody>
+    <tr><td>Sodium</td><td>Children, 1–3 y</td><td>Reduce intakes if above 1,200 mg/day<sup>a</sup></td></tr>
+    <tr><td></td><td>Adolescents, 14–18 y</td><td>Reduce intakes if above 2,300 mg/day</td></tr>
+    <tr><td></td><td>Adults, ≥ 19 y</td><td>Reduce intakes if above 2,300 mg/day</td></tr>
+    </tbody></table>"""
+    rows = {v.life_stage_id: v.value for v in parse_nasem_table("appJ_tab7", page, {})}
+    assert rows["child_1_3y"] == 1200
+    assert rows["female_14_18y"] == 2300 and rows["male_gt70y"] == 2300
+    assert len(rows) == 1 + 2 + 8

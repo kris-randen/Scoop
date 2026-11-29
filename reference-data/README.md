@@ -17,12 +17,28 @@ are meant to read the same files instead of hard-coding numbers.
 | `daily_values/profiles.json` + `*.csv` | Daily-value profiles: FDA 2016 DVs, and the exact legacy Scoop DV profile | JSON + CSV |
 | `legacy/swift_required_intakes_v0.csv` | The hand-typed Swift DRI table, extracted mechanically | CSV (generated) |
 | `legacy/swift_vs_cited.csv` | Where the Swift table differs from the cited tables | CSV (generated) |
-| `build/scoop-reference.json` | Everything above in one file, for Swift `Codable` or any JSON consumer | JSON (generated) |
+| `../Sources/Scoop/Resources/scoop-reference.json` | Everything above in one file, loaded by the Swift package | JSON (generated) |
+| `legacy/swift_source_c450488/` | Frozen copies of the Swift files that held the old hand-typed values | Swift (not compiled) |
 | `schema/bundle.schema.json` | JSON Schema for the bundle | JSON Schema |
 
-CSV and JSON are the source of truth. Edit them, then run `python -m scoop_ref validate`,
-`python -m scoop_ref bundle` and `python -m scoop_ref legacy` from `../python` (with `PYTHONPATH=src`
-or after `pip install -e ../python`). A test fails if the bundle is out of date.
+CSV and JSON are the source of truth. Edit them, then run `python -m scoop_ref validate` and
+`python -m scoop_ref bundle` from `../python` (with `PYTHONPATH=src` or after `pip install -e ../python`).
+The bundle is written to `Sources/Scoop/Resources/scoop-reference.json`, where the Swift package loads it
+(`ReferenceData.shared`, `Intakes.required`, `Profiles.profile`). A test fails if it is out of date.
+
+## Automatic checks against the original sources
+
+`.github/workflows/ci.yml` runs on every push, with no saved copies of the sources:
+
+- `pytest -m live` downloads the National Academies tables from NCBI (RDA/AI for vitamins, elements,
+  water and macronutrients; ULs; sodium CDRR) and compares every value and RDA-vs-AI label with
+  `dri/nasem_dri_values.csv`. It also downloads USDA FoodData Central records and checks that our
+  FDC nutrient ids exist with the unit names we expect.
+- The Swift tests check that `Intakes.required` and `Profiles.profile` read the data correctly, and
+  `FDCLiveTests` downloads FDC records and checks that Scoop's parser gives the same amounts USDA
+  publishes, after unit conversion.
+
+If NCBI or USDA is down, the run fails. The USDA calls use the `FDC_API_KEY` repository secret.
 
 ## Value rows (`dri/*_values.csv`)
 
@@ -42,8 +58,8 @@ The intake target for a group is its RDA if one exists, else its AI. RDA and AI 
 
 ## Status of the numbers
 
-- **Checked (1,298 rows):** every vitamin and mineral RDA/AI, UL and the sodium CDRR, for all 22
-  life-stage groups, matched against the National Academies summary tables (Appendix J of the 2019
+- **Checked (1,292 rows):** every vitamin and mineral RDA/AI and UL for all 22 life-stage groups, and
+  the sodium CDRR for children and non-pregnant adults, matched against the National Academies summary tables (Appendix J of the 2019
   Sodium and Potassium report, [NCBI NBK545442](https://www.ncbi.nlm.nih.gov/books/NBK545442/)),
   fetched 29 Nov 2026. Health Canada's tables were also read as a second source.
 - **From memory, not yet checked (132 rows + 100 AMDR rows + FDA DVs):** water, carbohydrate,
@@ -51,7 +67,8 @@ The intake target for a group is its RDA if one exists, else its AI. RDA and AI 
   These are the standard published numbers as I recall them, but nobody has compared them with
   the source yet.
 - **Interpretation:** the AMDR table has no pregnancy or lactation rows; the 4-18 y band is applied
-  to pregnant and lactating teens (14-18 y).
+  to pregnant and lactating teens (14-18 y). The sodium CDRR table has no pregnancy or lactation rows
+  either; the adult 2,300 mg is applied.
 - **Legacy:** the Scoop legacy DV profile is copied exactly from Swift so NQI-legacy can be
   reproduced. It is a mix of FDA DVs, adult male DRIs and values with no recorded source (sugar 20 g,
   saturated fat 13 g, trans fat 2 g, EPA 0.5 g, DHA 0.5 g); see the notes column.
@@ -90,5 +107,4 @@ Errors found in the legacy DRI table (from `legacy/swift_vs_cited.csv`):
   nickel, silicon, vanadium, sulfate).
 - Unit conversion between FDC food units and DRI units (e.g. FDC copper in mg vs DRI ug; folate
   total vs DFE; niacin vs niacin equivalents). The catalog notes these but does not convert yet.
-- Swift loading code. The bundle and schema are ready for a `Codable` model; wiring it into the
-  app is a follow-up.
+- The live check does not yet cover the AMDR table or the FDA Daily Values (eCFR).

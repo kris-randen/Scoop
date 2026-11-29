@@ -1379,12 +1379,12 @@ sodium,female_19_30y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Redu
 sodium,female_31_50y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
 sodium,female_51_70y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
 sodium,female_gt70y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
-sodium,pregnancy_14_18y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
-sodium,pregnancy_19_30y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
-sodium,pregnancy_31_50y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
-sodium,lactation_14_18y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
-sodium,lactation_19_30y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
-sodium,lactation_31_50y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,checked,Reduce intakes if above this level.
+sodium,pregnancy_14_18y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,interpretation,Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level.
+sodium,pregnancy_19_30y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,interpretation,Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level.
+sodium,pregnancy_31_50y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,interpretation,Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level.
+sodium,lactation_14_18y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,interpretation,Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level.
+sodium,lactation_19_30y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,interpretation,Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level.
+sodium,lactation_31_50y,CDRR,2300,mg,total,nasem_2019_sodium_potassium,interpretation,Source CDRR table has no pregnancy/lactation rows; the adult value is applied. Reduce intakes if above this level.
 zinc,infant_0_6m,AI,2,mg,total,iom_2001_micronutrients,checked,
 zinc,infant_7_12m,RDA,3,mg,total,iom_2001_micronutrients,checked,
 zinc,child_1_3y,RDA,3,mg,total,iom_2001_micronutrients,checked,
